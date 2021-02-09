@@ -12,3 +12,10 @@ command /paste:
         send the link of the last built paste                                              #sends the pastebin link of the paste that you just built
 ```
 It's very simple yuhyuh i don't know how to properly explain stuff but hopefully that made at least a little bit of sense
+
+Reading pastes is even simpler!
+
+```vb
+command /read:
+	trigger:
+		send the paste response from "bpgexBcS" with the dev key {@devKey}          #the key is the last letters on a pastebin link. for example, bpgexBcS comes from pastebin.com/bpgexBcS```
