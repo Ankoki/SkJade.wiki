@@ -45,6 +45,7 @@ on holo touch:
 ## Placeholders  
 
 You can make your own placeholders for holographic displays with SkJade!  
+Your function registered with the placeholder is called every second, so this is regularly updated!
 ```vb
 command /createhologram:
     trigger:
