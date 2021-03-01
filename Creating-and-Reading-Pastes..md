@@ -1,4 +1,7 @@
-Creating a paste is very very simple. We are going to use a basic command as an example.
+# Creating a paste is very very simple!  
+
+First of all, you will need your PastebinAPI developer key! You can get that from [this website](https://pastebin.com/doc_api#1), you must be logged in!  
+We are going to use a basic command as an example, each line has a comment to explain what's happening!  
 ```vb
 command /paste:
     trigger:
@@ -12,11 +15,24 @@ command /paste:
         wait 1 tick                                                                        #we wait a tick to make sure the pastebin is created, and that the last built paste is set!
         send the link of the last built paste                                              #sends the pastebin link of the paste that you just built
 ```
-It's very simple yuhyuh i don't know how to properly explain stuff but hopefully that made at least a little bit of sense
+It's very simple yuhyuh i don't know how to properly explain stuff but hopefully that made at least a little bit of sense!  
 
-Reading pastes is even simpler!
+## Reading pastes is even simpler!
 
 ```vb
 command /read:
 	trigger:
-		send the paste response from "bpgexBcS" with the dev key {@devKey}          #the key is the last letters on a pastebin link. for example, bpgexBcS comes from pastebin.com/bpgexBcS```
+		send the paste response from "bpgexBcS" with the dev key {@devKey}
+```
+
+The key is the last letters on a pastebin link. for example, bpgexBcS comes from pastebin.com/bpgexBcS
+
+## You may have some issues with creating a pastebin, such as this:
+
+**[18:37:20 INFO]: There was an error building your paste!**
+**Server returned HTTP response code: 422 for URL: https://pastebin.com/api/api_post.php**
+
+There are a few reasons which could have happened, and here are the ones i know of so far:
+
+* You can only create a maximum of 10 pastes per day, per IP.
+* You are trying to read a private paste. Support for reading these may be added in the future, however not forseeable.
