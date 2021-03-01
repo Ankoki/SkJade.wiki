@@ -1,4 +1,4 @@
-Hi! SkJade has a section where you can create holographic displays with skript!  
+# Hi! SkJade has a section where you can create holographic displays with skript!  
 
 First of all, we want to know how to create one, and it's fairly simple! Please note you would need to recreate every hologram on startup!  
 
@@ -9,7 +9,11 @@ command /createholo <text> <text>:
         add line arg-2 to the hologram with id arg-1
         send "You have created a hologram with the id %arg-1% :D"
 ```
-Now, the ID of a hologram is how you will change it and manage events! There are two events which you can use, on hologram touch and on hologram click. The lines have to be made touchable and clickable.  
+Now, the ID of a hologram is how you will change it and manage events!  
+
+## Events  
+
+There are two events which you can use, on hologram touch and on hologram click. The lines have to be made touchable and clickable.  
 ```vb
 command /createclickableholo <text> <text>:
     trigger:
@@ -37,4 +41,24 @@ on holo touch:
     send "Heres a diamond for touching me!"
     add glowing diamond to event-hologram
 ```
+
+## Placeholders  
+
+You can make your own placeholders for holographic displays with SkJade!  
+```vb
+command /createhologram:
+    trigger:
+        create a hologram at player's location with id arg-1
+        set {_holo} to the hologram with id arg-1
+        add line "Hello! The placeholder is -> %%randomNumber%%!" to {_holo}
+
+command /registerplaceholder:
+    trigger:
+        register a holographic placeholder "randomNumber" to run the function randomNumber()
+        send "You have registered a placeholder!"
+
+function randomNumber() :: text:
+	return "%random integer between 1 and 100%"
+```
+Your function HAS to return a text, or it will error!
 If there's anything that you want explaining better, make sure to tell me!
