@@ -51,6 +51,7 @@ command /createhologram:
         create a hologram at player's location with id arg-1
         set {_holo} to the hologram with id arg-1
         add line "Hello! The placeholder is -> %%randomNumber%%!" to {_holo}
+        send "You have created your hologram with a placeholder!"
 
 command /registerplaceholder:
     trigger:
@@ -60,5 +61,5 @@ command /registerplaceholder:
 function randomNumber() :: text:
 	return "%random integer between 1 and 100%"
 ```
-Your function HAS to return a text, or it will error!  
+Your function HAS to return a text, or it will error! Also make sure to remember to register the placeholder BEFORE creating your hologram!  
 If there's anything that you want explaining better, make sure to tell me!
