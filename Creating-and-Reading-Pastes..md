@@ -9,6 +9,7 @@ command /paste:
         set the text of {_paste} to "Hello! This is a test pastebin made with SkJade!"     #sets the text of the paste
         make {_paste} be public                                                            #by default they are public, however they can be unlisted or private
         build {_paste} with the dev key {@devKey}                                          #your developer key is individual to you
+        wait 1 tick                                                                        #we wait a tick to make sure the pastebin is created, and that the last built paste is set!
         send the link of the last built paste                                              #sends the pastebin link of the paste that you just built
 ```
 It's very simple yuhyuh i don't know how to properly explain stuff but hopefully that made at least a little bit of sense
