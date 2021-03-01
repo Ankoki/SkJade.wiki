@@ -60,5 +60,5 @@ command /registerplaceholder:
 function randomNumber() :: text:
 	return "%random integer between 1 and 100%"
 ```
-Your function HAS to return a text, or it will error!
+Your function HAS to return a text, or it will error!  
 If there's anything that you want explaining better, make sure to tell me!
