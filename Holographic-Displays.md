@@ -1,4 +1,4 @@
-# Hi! SkJade has a section where you can create holographic displays with skript!  
+# SkJade has a section where you can create holographic displays with skript ^.^  
 
 First of all, we want to know how to create one, and it's fairly simple! Please note you would need to recreate every hologram on startup!  
 
@@ -14,32 +14,35 @@ Now, the ID of a hologram is how you will change it and manage events!
 ## Events  
 
 There are two events which you can use, on hologram touch and on hologram click. The lines have to be made touchable and clickable.  
+In events, to get the hologram you must use `event-hologram`! 
 ```vb
-command /createclickableholo <text> <text>:
+command /createclickableholo <text>:
     trigger:
-        create a hologram at player's location with id arg-1
-        set {_holo} to the hologram with id arg-1
-        add line arg-2 to {_holo}
+        create a hologram at player's location with id "myHologram!"
+        set {_holo} to the hologram with id "myHologram!"
+        add line arg-1 to {_holo}
         make line 1 of {_holo} clickable
-        send "You have created a clickable hologram with the id %arg-1% :D"
+        send "You have created a clickable hologram with the id myHologram! :D"
 
 on holo click:
-    send "Heres a diamond for clicking me!"
-    add glowing diamond to event-hologram
+    if event-hologram = hologram with id "myHologram!":
+        send "Heres a diamond for clicking me!"
+        add glowing diamond to event-hologram
 ```
 You can also check what hologram has been clicked, but that's optional! Touching is exactly the same, however it gets fired very very fast, so I HIGHLY recommend adding cooldowns for anything utilising this feature!  
 ```vb
 command /createclickableholo <text> <text>:
     trigger:
-        create a hologram at player's location with id arg-1
-        set {_holo} to the hologram with id arg-1
-        add line arg-2 to {_holo}
+        create a hologram at player's location with id "myHologram!"
+        set {_holo} to the hologram with id "myHologram!"
+        add line arg-1 to {_holo}
         make line 1 of {_holo} touchable
-        send "You have created a touchable hologram with the id %arg-1% :D"
+        send "You have created a touchable hologram with the id myHologram! :D"
 
 on holo touch:
-    send "Heres a diamond for touching me!"
-    add glowing diamond to event-hologram
+    if event-hologram = hologram with id "myHologram!":
+        send "Heres a diamond for touching me!"
+        add glowing diamond to event-hologram
 ```
 
 ## Placeholders  
