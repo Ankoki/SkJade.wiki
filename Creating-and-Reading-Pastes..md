@@ -1,10 +1,10 @@
 # Creating a paste is very very simple!  
 
-First of all, you will need your PastebinAPI developer key! You can get that from [this website](https://pastebin.com/doc_api#1), you must be logged in!  
+First of all, you will need your PastebinAPI developer key! You can get that from [this website](https://pastebin.com/doc_api#1), you must be logged in! I recommend you put this in an option as if you ask people for help you may share your developer key by accident!  
 We are going to use a basic command as an example, each line has a comment to explain what's happening!  
 ```vb
 options:
-    devKey: mySuperSecretLongAsfDevKey
+    devKey: "mySuperSecretLongAsfDevKey"
 
 command /paste:
     trigger:
@@ -24,7 +24,7 @@ It's very simple yuhyuh i don't know how to properly explain stuff but hopefully
 
 ```vb
 options:
-    devKey: mySuperSecretLongAsfDevKey
+    devKey: "mySuperSecretLongAsfDevKey"
 
 command /read:
 	trigger:
