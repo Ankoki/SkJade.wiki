@@ -3,6 +3,9 @@
 First of all, you will need your PastebinAPI developer key! You can get that from [this website](https://pastebin.com/doc_api#1), you must be logged in!  
 We are going to use a basic command as an example, each line has a comment to explain what's happening!  
 ```vb
+options:
+    devKey: mySuperSecretLongAsfDevKey
+
 command /paste:
     trigger:
         create a new paste with the id "%player%'s paste"                                  #creates a new paste with that id
@@ -20,6 +23,9 @@ It's very simple yuhyuh i don't know how to properly explain stuff but hopefully
 ## Reading pastes is even simpler!
 
 ```vb
+options:
+    devKey: mySuperSecretLongAsfDevKey
+
 command /read:
 	trigger:
 		send the paste response from "bpgexBcS" with the dev key {@devKey}
