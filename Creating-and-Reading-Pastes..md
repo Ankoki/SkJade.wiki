@@ -42,3 +42,4 @@ There are a few reasons which could have happened, and here are the ones i know 
 
 * You can only create a maximum of 10 pastes per day, per IP.
 * You are trying to read a private paste. Support for reading these may be added in the future, however not forseeable.
+* Your API Key is most likely wrong, make sure it is right!
