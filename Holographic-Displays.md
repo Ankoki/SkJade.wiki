@@ -10,6 +10,10 @@ command /createholo <text> <text>:
         send "You have created a hologram with the id %arg-1% :D"
 ```
 Now, the ID of a hologram is how you will change it and manage events!  
+You can also add items to your holograms using 
+```vb
+add glowing diamond to the hologram with id "iamdoechii is fire"
+```
 
 ## Events  
 
@@ -44,6 +48,19 @@ on holo touch:
         send "Heres a diamond for touching me!"
         add glowing diamond to event-hologram
 ```
+
+## Visibility  
+
+SkJade's holograms can be made visible to certain players, and to make this easier, you can make a hologram hidden by default!  
+```vb  
+create a hologram at player with id "nicki minaj is the queen of rap" to be hidden by default
+```
+
+This would make a hologram be invisible to everyone, then you can use
+```vb
+(show|hide) %holograms% (to|from) %players%
+```
+to control who sees the hologram!  
 
 ## Placeholders  
 
