@@ -49,6 +49,21 @@ on holo touch:
         add glowing diamond to event-hologram
 ```
 
+## Setting lines  
+
+As of the release of 1.3.1, you can now set the contents of a hologram line, its also very simple!  
+```vb
+on skript load:
+    create a new hologram at location(100, 100, 100, world("world")) with id "test"
+    add "&7&oI've yet to be clicked..." to hologram with id "test"
+    make line 1 of hologram with id "test" to be clickable
+
+on holo click:
+    if id of event-hologram = "test":
+        set contents of event-line to "&e%player% &7clicked me last"
+```
+Please note if the hologram line is an item line (has an item on it), it can only be set to another item. The same goes for text lines.
+
 ## Visibility  
 
 SkJade's holograms can be made visible to certain players, and to make this easier, you can make a hologram hidden by default!  
