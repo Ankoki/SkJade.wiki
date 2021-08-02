@@ -14,7 +14,11 @@ You can also add items to your holograms using
 ```vb
 add glowing diamond to the hologram with id "iamdoechii is fire"
 ```
-
+You can also edit lines of an existing hologram.  
+```vb
+set the content of hologram with id "nicki minaj" to "Hello!"
+```  
+You can set the contents to an item if the line is originally an item, however you cannot change from a text to an item, or vice versa.
 ## Events  
 
 There are two events which you can use, on hologram touch and on hologram click. The lines have to be made touchable and clickable.  
