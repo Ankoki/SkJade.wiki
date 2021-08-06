@@ -16,7 +16,7 @@ add glowing diamond to the hologram with id "iamdoechii is fire"
 ```
 You can also edit lines of an existing hologram.  
 ```vb
-set the content of hologram with id "nicki minaj" to "Hello!"
+set the content of line 1 of hologram with id "nicki minaj" to "Hello!"
 ```  
 You can set the contents to an item if the line is originally an item, however you cannot change from a text to an item, or vice versa.
 ## Events  
