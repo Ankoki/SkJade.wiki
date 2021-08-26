@@ -86,7 +86,7 @@ to control who sees the hologram!
 You can make your own placeholders for holographic displays with SkJade!  
 Your function registered with the placeholder is called every second, so this is regularly updated!
 ```vb
-command /createhologram:
+command /createhologram <text>:
     trigger:
         create a hologram at player's location with id arg-1
         set {_holo} to the hologram with id arg-1
