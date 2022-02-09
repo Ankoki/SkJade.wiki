@@ -86,17 +86,15 @@ to control who sees the hologram!
 You can make your own placeholders for holographic displays with SkJade!  
 Your function registered with the placeholder is called every second, so this is regularly updated!
 ```vb
+on load:
+    register a holographic placeholder "RANDOM-NUMBER" to run the function randomNumber()
+
 command /createhologram <text>:
     trigger:
         create a hologram at player's location with id arg-1
         set {_holo} to the hologram with id arg-1
-        add line "Hello! The placeholder is -> %%randomNumber%%!" to {_holo}
+        add line "Hello! The placeholder is -> RANDOM-NUMBER!" to {_holo}
         send "You have created your hologram with a placeholder!"
-
-command /registerplaceholder:
-    trigger:
-        register a holographic placeholder "randomNumber" to run the function randomNumber()
-        send "You have registered a placeholder!"
 
 function randomNumber() :: text:
 	return "%random integer between 1 and 100%"
